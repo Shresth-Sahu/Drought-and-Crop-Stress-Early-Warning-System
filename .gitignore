@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python virtual environments & secrets
+venv/
+.venv/
+.env
+
+# React / Node packages
+frontend/node_modules/
+frontend/dist/
+
+# Heavy ML models & raw datasets (share these on Google Drive instead)
+*.pth
+*.pt
+*.pkl
+*.h5
+*.zip
+data/raw_images/
+data/storage.db
